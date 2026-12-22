@@ -1,0 +1,8 @@
+test,origin,down_x,down_y,up_x,up_y,hold_ms,result
+tap,Android,490,322,490,322,0,pass
+hold,Android,980,644,980,644,1100,pass
+drag,Android,490,644,1470,644,600,pass
+tap,Android,1715,966,1715,966,0,pass
+multi_contact,Windows,478,628,347,628,,pass
+multi_contact,Windows,1375,628,1507,628,,pass
+cancel,Windows,777,628,777,628,,pass

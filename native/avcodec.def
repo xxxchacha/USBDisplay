@@ -1,0 +1,12 @@
+LIBRARY avcodec-63.dll
+EXPORTS
+avcodec_find_decoder
+avcodec_alloc_context3
+avcodec_free_context
+avcodec_open2
+avcodec_send_packet
+avcodec_receive_frame
+av_packet_alloc
+av_packet_free
+av_packet_unref
+av_new_packet
